@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Air Quality Assistant | Atmospheric Health Monitor</title>
+  <meta name="description" content="Calibrated scientific air quality instrument providing real-time PM2.5, PM10, NO2, O3 monitoring, WHO-benchmarked guidelines, and household health protection.">
+  <meta name="theme-color" content="#0F5C4D">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Air Quality Assistant | Atmospheric Health Monitor">
+  <meta property="og:description" content="Scientific air quality measurements, hourly particulate projections, and actionable health advice.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Fraunces (Headings) & DM Sans (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&display=swap" rel="stylesheet">
+
+  <!-- Favicon & PWA -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <link rel="manifest" href="/manifest.json">
+
+  <!-- Design System Stylesheet -->
+  <link rel="stylesheet" href="/styles/main.css?v=2.4">
+
+  <!-- Optional Firebase Client Configuration Injection -->
+  <script>
+    window.__FIREBASE_CONFIG__ = {
+      apiKey: "",
+      authDomain: "",
+      projectId: "",
+      storageBucket: "",
+      messagingSenderId: "",
+      appId: ""
+    };
+  </script>
+</head>
+<body>
+  <!-- Application Mount Root -->
+  <div id="root"></div>
+
+  <!-- Main ES Module Application Script -->
+  <script type="module" src="/app.js?v=2.4"></script>
+
+  <!-- PWA Offline Service Worker Registration -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js').catch((err) => {
+          console.warn('PWA service worker registration failed:', err);
+        });
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "fluid": true,
+  "functions": {
+    "main.py": {
+      "includeFiles": "{backend/**,frontend/**}",
+      "excludeFiles": "{tests/**,data/**,__pycache__/**,.venv/**}"
+    }
+  },
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/main.py" }
+  ]
+}
