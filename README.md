@@ -100,8 +100,6 @@ pip install -r requirements.txt
 Copy `.env.example` to `.env`:
 ```bash
 cp .env.example .env
-```
-Add your free **Google Gemini API Key** from [Google AI Studio](https://aistudio.google.com/app/apikey):
 ```ini
 GEMINI_API_KEY=AIzaSyYourGeminiApiKeyHere
 ```
@@ -110,43 +108,4 @@ GEMINI_API_KEY=AIzaSyYourGeminiApiKeyHere
 ```bash
 uvicorn backend.main:app --reload --host 127.0.0.1 --port 8000
 ```
-Visit `http://127.0.0.1:8000` in your web browser.
-
----
-
-## 🧪 Testing & Verification
-
-Run the comprehensive smoke test suite:
-```bash
-python tests/smoke.py
-```
-Outputs:
-```text
-=== AIR QUALITY ASSISTANT SMOKE TEST ===
-1. Testing /health ... OK (HTTP 200)
-2. Testing /api/geo/cities ... OK (Found 4 cities)
-3. Testing /api/aq/current (Delhi) ... OK (AQI=168, PM2.5=88.0 ug/m3)
-4. Testing /api/aq/forecast (Delhi) ... OK (24 hourly points)
-5. Testing /api/auth/register ... OK
-6. Testing /api/me ... OK (User authenticated: demo_user)
-7. Testing /api/advice/personal ... OK
-8. Testing /api/assistant/chat ... OK
-9. Testing /api/plan/genai ... OK
-10. Testing /api/chat/day-planner ... OK
-11. Testing /api/impact/stats ... OK
-=== ALL SMOKE TESTS PASSED ===
-```
-
----
-
-## 📑 API Reference
-
-| Endpoint | Method | Description |
-| :--- | :--- | :--- |
-| `/api/plan/genai` | `POST` | Generates personalized diurnal routine, indoor hacks, and alternatives using Gemini JSON schema. |
-| `/api/chat/day-planner` | `POST` | Conversational daily itinerary optimizer based on live forecast window. |
-| `/api/vision/spotter` | `POST` | Multimodal Gemini Vision photo analysis for smoke and air quality hazards. |
-| `/api/impact/log` | `POST` | Logs completed user action, calculates avoided PM2.5 dose & CO2 saved. |
-| `/api/impact/stats` | `GET` | Aggregated weekly stats, streak counter, and community clean air score. |
-| `/api/user/delete-data`| `POST` | GDPR & CCPA right-to-be-forgotten personal data deletion. |
-| `/api/auth/*` | `POST` | Registration, login, session cookies, and invite codes. |
+https://air-quality-assistant-fawn.vercel.app/
