@@ -1,8 +1,6 @@
 # Air Quality Assistant &bull; Atmospheric Health Instrument & GenAI Smog Assistant
 
-An environmental intelligence web application built for **Google Hack2Skill**, designed with a **calm scientific instrument** aesthetic (clean, trustworthy, data-first), powered by **Google Gemini API** (`google-genai`), **Firebase Authentication**, and real-time **Open-Meteo Atmospheric Telemetry**.
-
----
+An environmental intelligence web application built for **Google Hack2Skill**, designed with a **calm scientific instrument** aesthetic (clean, trustworthy, data-first), powered by **Google Gemini API** (`google-genai`), **Firebase Authentication**, and real-time Open-Meteo Atmospheric Telemetry
 
 ## 🏆 Problem Statement Alignment 
 
